@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>USCF CBE DSM</title>
+  <link rel="stylesheet" href="uscf1.2.css"/>
+</head>
+<body>
+
+  <header>
+    <h1 id="title">USCF CBE DSM</h1>
+    <div class="lang-switch">
+      <label for="language">Language:</label>
+      <select id="language">
+        <option value="en">English</option>
+        <option value="sw">Kiswahili</option>
+      </select>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="section left">
+      <div class="text">
+        <h2 id="homeTitle">Welcome to USCF CBE DSM</h2>
+        <p id="homeText">“Yesu Kristo ni Bwana, milele na milele.” Mahali pa neema, ibada safi, na upendo wa kweli wa wanafunzi wa Kristo.</p>
+      </div>
+      <div class="image">
+        <img src="uscf3.jpeg" alt="Ibada ya wanafunzi">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section right">
+      <div class="image">
+        <img src="uscf1.jpeg.jpeg" alt="Historia ya USCF">
+      </div>
+      <div class="text">
+        <h2 id="aboutTitle">About Us</h2>
+        <p id="aboutText">USCF ni mwangaza wa kiroho chuoni – huduma ya wanafunzi Wakristo inayozingatia Maandiko na kushuhudia Kristo katika maisha ya kila siku.</p>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule" class="section left">
+      <div class="text">
+        <h2 id="scheduleTitle">Worship Schedule</h2>
+        <ul id="scheduleList">
+          <li>Tuesday: 10:00 AM and 8:00 PM</li>
+          <li>Wednesday: Prayer and intercession at 2:00 PM</li>
+          <li>Thursday: Campus worship at 2:00 PM</li>
+          <li>Friday: Praise and worship</li>
+        </ul>
+      </div>
+      <div class="image">
+        <img src="uscf1.jpeg.jpeg" alt="Ratiba ya ibada">
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section right">
+      <div class="image">
+        <img src="uscf2.jpeg.jpeg" alt="Matukio ya ibada">
+      </div>
+      <div class="text">
+        <h2 id="galleryTitle">Gallery</h2>
+        <p id="galleryText">Angalia matukio halisi ya ibada, huduma, na mikutano ya wanafunzi wakimsifu Mungu kwa uaminifu.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section left">
+      <div class="text">
+        <h2 id="contactTitle">Contact Us</h2>
+        <p id="contactText">Barua pepe: <strong>uscfcbedsm@gmail.com</strong><br/> Simu: <strong>+255 712 345 678</strong></p>
+      </div>
+      <div class="image">
+        <img src="uscf4.jpeg" alt="Mawasiliano ya huduma">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 USCF CBE DSM – United in Worship</p>
+  </footer>
+
+  <!-- Language Script -->
+  <script>
+    const translations = {
+      en: {
+        homeTitle: "Welcome to USCF CBE DSM",
+        homeText: "A place of worship, unity, and joy for students under CCT.",
+        aboutTitle: "About Us",
+        aboutText: "USCF CBE DSM is a vibrant fellowship of Christian students at the College of Business Education.",
+        scheduleTitle: "Worship Schedule",
+        scheduleList: [
+          "Tuesday: 10:00 AM and 8:00 PM",
+          "Wednesday: Prayer and intercession at 2:00 PM",
+          "Thursday: Campus worship at 2:00 PM",
+          "Friday: Praise and worship"
+        ],
+        galleryTitle: "Gallery",
+        galleryText: "Explore moments from our worship sessions and joyful gatherings.",
+        contactTitle: "Contact Us",
+        contactText: "Email: <strong>uscfcbedsm@gmail.com</strong><br/>Phone: <strong>+255 712 345 678</strong>"
+      },
+      sw: {
+        homeTitle: "Karibu USCF CBE DSM",
+        homeText: "“Yesu Kristo ni Bwana, milele na milele.” Mahali pa neema, ibada safi, na upendo wa kweli wa wanafunzi wa Kristo.",
+        aboutTitle: "Kuhusu Sisi",
+        aboutText: "USCF ni mwangaza wa kiroho chuoni – huduma ya wanafunzi Wakristo inayozingatia Maandiko na ushuhuda wa Kristo.",
+        scheduleTitle: "Ratiba ya Ibada",
+        scheduleList: [
+          "Jumanne: Saa 10:00 na saa 2:00 usiku",
+          "Jumatano: Maombi na maombezi saa 2:00 alasiri",
+          "Alhamisi: Ibada chuoni saa 2:00 alasiri",
+          "Ijumaa: Kusifu na kuabudu"
+        ],
+        galleryTitle: "Matukio",
+        galleryText: "Angalia matukio halisi ya ibada, huduma, na mikutano ya wanafunzi wakimsifu Mungu kwa uaminifu.",
+        contactTitle: "Wasiliana Nasi",
+        contactText: "Barua pepe: <strong>uscfcbedsm@gmail.com</strong><br/>Simu: <strong>+255 712 345 678</strong>"
+      }
+    };
+
+    document.getElementById("language").addEventListener("change", function () {
+      const lang = this.value;
+      const t = translations[lang];
+      document.getElementById("homeTitle").textContent = t.homeTitle;
+      document.getElementById("homeText").textContent = t.homeText;
+      document.getElementById("aboutTitle").textContent = t.aboutTitle;
+      document.getElementById("aboutText").textContent = t.aboutText;
+      document.getElementById("scheduleTitle").textContent = t.scheduleTitle;
+
+      const scheduleList = document.getElementById("scheduleList");
+      scheduleList.innerHTML = "";
+      t.scheduleList.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        scheduleList.appendChild(li);
+      });
+
+      document.getElementById("galleryTitle").textContent = t.galleryTitle;
+      document.getElementById("galleryText").textContent = t.galleryText;
+      document.getElementById("contactTitle").textContent = t.contactTitle;
+      document.getElementById("contactText").innerHTML = t.contactText;
+    });
+  </script>
+
+</body>
+</html>
